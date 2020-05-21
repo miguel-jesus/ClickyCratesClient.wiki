@@ -1,4 +1,24 @@
 Como su nombre indica esta clase la usamos para registrar a nuestros usuarios tanto en la tabla ASPNetUsers como la que hemos creado Players.
 ***
+Componentes que necesarios
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/712830178098806825/componentesR.png)
+***
+RegisterUser
+![](https://cdn.discordapp.com/attachments/616004065545158686/712830367114985512/RegisterUser.png)
+***
+InsertPlayer
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/712830816698236958/InsertPlayer.png)
+***
+RegisterNewUser
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/712831313966530572/RegisterNewUser.png)
+***
+Y por último le vamos a dar funcionalidad al boton register de cuando hagamos click.Recordamos que este script register 
+lo añadiremos al contenedor de Register que contiene todo.
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/712829491273007114/30e4566805d93fab0cda646e08c8dca2.gif)
+
 
 
