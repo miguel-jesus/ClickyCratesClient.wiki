@@ -9,11 +9,11 @@ RegisterUser
 ***
 InsertPlayer
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/712830816698236958/InsertPlayer.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/716290827369840701/InsertPlayer.png)
 ***
 RegisterNewUser
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/712831313966530572/RegisterNewUser.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/716311619264708608/RegisterNewUser.png)
 ***
 Y por último le vamos a dar funcionalidad al boton register de cuando hagamos click.Recordamos que este script register 
 lo añadiremos al contenedor de Register que contiene todo.
