@@ -1,8 +1,9 @@
+# Interfaz de registro 
 Ahora nos disponemos a crear una interfaz para poder registrarnos y hacer login con el usuario registrado juntando la API con el cliente.
 
 Vamos a crear algo asi
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/711994237989683290/estructura.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/716186167351050290/interfaz.PNG)
 
 Ahora vamos a especificar todos los campos que hemos visto en la imagen anterior son elementos UI esto quiere decir que 
 cuando añadamos uno se añadirá un canvas. Todos los fondos que vemos son imágenes.
@@ -26,3 +27,8 @@ y por último le añadiremos un placeholder, es decir ,un texto para ayudar al u
 Y para acabar ,¿Cómo deshabilitamos los botones Play y logOut?
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/712001875938902067/boton_desactivado.png)
+***
+# Interfaz del juego
+Ahora nos dispondremos a crear la interfaz del juego o mejor dicho a retocarla ,debido a que tenemos mayoritariamente todo pero debemos retocarla para obtener lo que queremos. Como se hace este juego y su interfaz lo podemos encontrar en el link a continuación [User interface Clicky Crates](https://learn.unity.com/project/unit-5-user-interface?language=en&courseId=5cf96c41edbc2a2ca6e8810f)
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/716195153739513876/interfazJuego.png)
