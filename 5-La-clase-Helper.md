@@ -18,3 +18,5 @@ Esta clase la usaremos para inicializar el token ,obtener el id y obtener la inf
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/716241362533482566/UpdateInfoPlayer.png)
 
+Ahora ya podriamos volver a la clase [Player](https://github.com/miguel-jesus/ClickyCratesClient/wiki/4-La-clase-Player)
+
