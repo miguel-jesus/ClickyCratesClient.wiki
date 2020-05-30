@@ -2,7 +2,11 @@ Ahora veremos como hacer login y logout con estos dos scripts,hay que recordar q
 ***
 Login
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/712840712886157342/loginCompo.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/716319758567342161/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/716321606246334544/loginstart.png)
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/716321739667144704/unknown.png)
 ***
 
 Logout
