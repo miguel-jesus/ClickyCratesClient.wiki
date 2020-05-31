@@ -15,8 +15,8 @@ RegisterNewUser
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/716311619264708608/RegisterNewUser.png)
 ***
-Y por último le vamos a dar funcionalidad al boton register de cuando hagamos click.Recordamos que este script register 
-lo añadiremos al contenedor de Register que contiene todo.
+Y por último le vamos a dar funcionalidad al botón register de cuando hagamos click.Recordamos que este script register 
+lo añadiremos al contenedor de Register que contiene todos los campos/inputs que utilizamos para el registro del usuario.
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/712829491273007114/30e4566805d93fab0cda646e08c8dca2.gif)
 
