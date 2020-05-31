@@ -1,6 +1,6 @@
-Ahora veremos como pasar a la siguiente escena para jugar una vez que hagamos login y quitar el juego en cualquier ocasión.
+**Ahora veremos como pasar a la siguiente escena para jugar una vez que hagamos login y quitar el juego en cualquier ocasión.**
 
-Hay que recordar de poner estos scripts en sus respectivos botones.
+### Hay que recordar de poner estos scripts en sus respectivos botones.
 ***
 **PlayGame**
 
