@@ -1,4 +1,4 @@
-Ahora veremos como hacer login y logout con estos dos scripts,hay que recordar que la idea de poner donde colocar los scripts es la misma que el último paso de la clase Register
+**Ahora veremos como hacer login y logout con estos dos scripts,hay que recordar que la idea de poner donde colocar los scripts es la misma que el último paso de la clase Register**
 ***
 **Login**
 
