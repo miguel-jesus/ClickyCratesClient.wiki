@@ -1,17 +1,17 @@
 Como su nombre indica esta clase la usamos para registrar a nuestros usuarios tanto en la tabla ASPNetUsers como la que hemos creado Players.
 ***
-Componentes que necesarios
+**Componentes que necesarios**
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/712830178098806825/componentesR.png)
 ***
-RegisterUser
+**RegisterUser**
 ![](https://cdn.discordapp.com/attachments/616004065545158686/712830367114985512/RegisterUser.png)
 ***
-InsertPlayer
+**InsertPlayer**
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/716290827369840701/InsertPlayer.png)
 ***
-RegisterNewUser
+**RegisterNewUser**
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/716311619264708608/RegisterNewUser.png)
 ***
