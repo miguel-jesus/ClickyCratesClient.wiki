@@ -1,4 +1,4 @@
-Esta clase la usaremos para inicializar el token ,obtener el id y obtener la información del jugador.
+**Esta clase la usaremos para inicializar el token ,obtener el id y obtener la información del jugador. Y también para obtener el número de objetos destruidos desde que el jugador empezó a jugar**
 ***
 **InitializeToken**
 
@@ -19,4 +19,8 @@ Esta clase la usaremos para inicializar el token ,obtener el id y obtener la inf
 ![](https://cdn.discordapp.com/attachments/616004065545158686/716241362533482566/UpdateInfoPlayer.png)
 
 Ahora ya podriamos volver a la clase [Player](https://github.com/miguel-jesus/ClickyCratesClient/wiki/4-La-clase-Player)
+***
+**Ahora dentro de la clase Helper haremos un bloque de comentario para separar y de esta forma organizar nuestras Coroutines de nuestro Helper**
+***
+**GetObjectsInfo**
 
