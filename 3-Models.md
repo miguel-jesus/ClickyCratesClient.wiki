@@ -27,4 +27,6 @@ El **LoginSerializable** ya que queremos hacer login con un usuario ya registrad
 Y por último el **PlayerSerializableList**. Si nos fijamos es una lista de tipo PlayerSerializable ¿Por qué de este tipo? Porque queremos que nos muestre en la interfaz del juego una lista con cierta información del jugador,y así de esta manera en nuestra lista solo habrá objetos del tipo del jugador.
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/716211073006436362/PlayerSerializableList.png)
+***
+![](https://cdn.discordapp.com/attachments/616004065545158686/717064305715052594/unknown.png)
 
