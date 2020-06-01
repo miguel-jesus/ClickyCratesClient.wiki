@@ -28,5 +28,5 @@ Y por último el **PlayerSerializableList**. Si nos fijamos es una lista de tipo
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/716211073006436362/PlayerSerializableList.png)
 ***
-![](https://cdn.discordapp.com/attachments/616004065545158686/717064305715052594/unknown.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/717065080935809034/unknown.png)
 
