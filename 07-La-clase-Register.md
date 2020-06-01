@@ -1,4 +1,4 @@
-Como su nombre indica esta clase la usamos para registrar a nuestros usuarios tanto en la tabla ASPNetUsers como la que hemos creado Players.
+**Como su nombre indica esta clase la usamos para registrar a nuestros usuarios tanto en la tabla ASPNetUsers como la que hemos creado Players. Y por último insertaremos el Id del usuario para tener una instancia en la tabla Objects.**
 ***
 **Componentes que necesarios**
 
@@ -10,6 +10,8 @@ Como su nombre indica esta clase la usamos para registrar a nuestros usuarios ta
 **InsertPlayer**
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/716290827369840701/InsertPlayer.png)
+***
+**InsertObjects**
 ***
 **RegisterNewUser**
 
