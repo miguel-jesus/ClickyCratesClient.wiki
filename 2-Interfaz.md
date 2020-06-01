@@ -32,4 +32,4 @@ cuando añadamos uno se añadirá un canvas. Todos los fondos que vemos son imá
 # Interfaz del juego
 **Ahora nos dispondremos a crear la interfaz del juego o mejor dicho a retocarla ,debido a que tenemos mayoritariamente todo pero debemos retocarla para obtener lo que queremos. Como se hace este juego y su interfaz lo podemos encontrar en el link a continuación [User interface Clicky Crates](https://learn.unity.com/project/unit-5-user-interface?language=en&courseId=5cf96c41edbc2a2ca6e8810f)**
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/716195153739513876/interfazJuego.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/717061327876784218/interfazJuego.png)
