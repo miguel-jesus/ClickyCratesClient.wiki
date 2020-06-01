@@ -24,11 +24,11 @@ Ahora ya podriamos volver a la clase [Player](https://github.com/miguel-jesus/Cl
 ***
 **GetObjectsInfo**
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/717098758126698616/getobjectsinfo.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/717117605311283350/getobjectsinfo.png)
 ***
 
 **UpdateInfoObjects**
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/717098996891385916/updateinfoObjects.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/717117458007195708/updateinfoObjects.png)
 
 * A diferencia del Update de Player en este no sobreescribimos la información guardada del objeto Object ,debido a que la lógica que usaremos hacemos el Update y seguidamente el Get de la información de Object sobreescribiendolo.
