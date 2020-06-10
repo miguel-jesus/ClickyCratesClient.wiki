@@ -17,7 +17,7 @@ Al final vemos que la idea es recoger los datos que recibimos de nuestro endPoin
 ***
 El **PlayerSerializable** es para una idea rápida ,es una copia exacta de nuestro model de la tabla Players que tenemos en nuestra API ,esto lo hacemos mas que nada para respetar el esquema que le hemos dado en la API y asi librarnos de posibles errores.
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/716201447737524315/unknown.png) 
+![](https://cdn.discordapp.com/attachments/616004065545158686/720316188638445708/unknown.png) 
 [Aquí podemos ver la comparativa](https://github.com/miguel-jesus/ClickyCratesApi/wiki/4-Crear-un-modelo-para-los-datos-de-nuestro-Player)
 ***
 El **LoginSerializable** ya que queremos hacer login con un usuario ya registrado ,en el que simplemente veremos si existe un usuario con esas credenciales y de ser así podremos hacer login sin problemas y una vez que haya funcionado guardaremos el Id y el nombre de nuestro usuario para no perderlo y tenerlo identificado.
