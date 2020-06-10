@@ -34,7 +34,7 @@ El **ObjectsSerializable**,es igual que el **PlayerSerializable**,solo que en es
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/717065280450461766/unknown.png)
 ***
-El **MessagesSerializable **,es igual que el **PlayerSerializable**,solo que en este caso es una copia exacta de nuestro model de la tabla Messages que tenemos en nuestra API ,esto lo hacemos mas que nada para respetar el esquema que le hemos dado en la API y así librarnos de posibles errores.
+El **MessagesSerializable**,es igual que el **PlayerSerializable**,solo que en este caso es una copia exacta de nuestro model de la tabla Messages que tenemos en nuestra API ,esto lo hacemos mas que nada para respetar el esquema que le hemos dado en la API y así librarnos de posibles errores.
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/720317410510503976/unknown.png)
 ***
