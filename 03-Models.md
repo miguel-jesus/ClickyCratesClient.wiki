@@ -1,4 +1,6 @@
-**Para hacer nuestro registro y login y tener la autorización para poder ver todo necesitamos 4 modelos o clases serializables : AspNetUserRegister, AuthorizationToken,PlayerSerializable y LoginSerializable. Y crearemos un quinto modelo llamado PlayerSerializableList para cuando recibamos la información de varios jugadores.**
+**Para hacer nuestro registro y login y tener la autorización para poder ver todo necesitamos 4 modelos o clases serializables : AspNetUserRegister, AuthorizationToken,PlayerSerializable y LoginSerializable. Crearemos un quinto modelo llamado PlayerSerializableList para cuando recibamos la información de varios jugadores. Y finalmente tres modelos más:
+ObjectsSerializable ,MessagesSerializable y MessagesSerializableList para poder recoger nuestro objetos Json y en el
+caso del List para cuando recuperemos una lista de tipo MessagesSerializable de la base de datos**
 
 ***
 
