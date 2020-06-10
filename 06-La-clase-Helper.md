@@ -21,6 +21,12 @@
 
 Ahora ya podriamos volver a la clase [Player](https://github.com/miguel-jesus/ClickyCratesClient/wiki/4-La-clase-Player)
 ***
+**UpdateBan**
+Es exactamente igual que el update anterior pero con una diferencia, no recibiremos parámetros todo lo haremos recogiendo la información que hay en el Player y solo cambiaremos el estado de banned a false porque esto lo ejecutaremos solo cuando haya pasado el tiempo para el desbann del Player
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/720385079922393108/unknown.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720379839441535056/unknown.png) 
+***
 **Ahora dentro de la clase Helper haremos un bloque de comentario para separar y de esta forma organizar nuestras Coroutines de nuestro Helper**
 ***
 **GetObjectsInfo**
