@@ -30,7 +30,15 @@ El **PlayerSerializableList**. Si nos fijamos es una lista de tipo PlayerSeriali
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/716211073006436362/PlayerSerializableList.png)
 ***
-Y por último el **ObjectsSerializable**,es igual que el **PlayerSerializable**,solo que en este caso es una copia exacta de nuestro model de la tabla Objects que tenemos en nuestra API ,esto lo hacemos mas que nada para respetar el esquema que le hemos dado en la API y asi librarnos de posibles errores.
+El **ObjectsSerializable**,es igual que el **PlayerSerializable**,solo que en este caso es una copia exacta de nuestro model de la tabla Objects que tenemos en nuestra API ,esto lo hacemos mas que nada para respetar el esquema que le hemos dado en la API y así librarnos de posibles errores.
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/717065280450461766/unknown.png)
+***
+El **MessagesSerializable **,es igual que el **PlayerSerializable**,solo que en este caso es una copia exacta de nuestro model de la tabla Messages que tenemos en nuestra API ,esto lo hacemos mas que nada para respetar el esquema que le hemos dado en la API y así librarnos de posibles errores.
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/720317410510503976/unknown.png)
+***
+El **MessagesSerializableList**. Si nos fijamos es una lista de tipo MessagesSerializable ¿Por qué de este tipo? Porque queremos que nos muestre en la interfaz del juego una lista con cierta información del jugador,y así de esta manera en nuestra lista solo habrá objetos del tipo del jugador.
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/720317311419940964/unknown.png)
 
