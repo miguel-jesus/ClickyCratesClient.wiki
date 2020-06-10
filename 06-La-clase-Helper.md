@@ -8,7 +8,7 @@
 ***
 **GetPlayerId**
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/720347005708402728/HelperGetPla.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/712807307284709466/HelperGetPla.png)
 ***
 **GetPlayerInfo**
 
