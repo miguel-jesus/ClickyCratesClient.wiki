@@ -13,4 +13,5 @@
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/716595078730350592/unknown.png)
 
+En el logout le pasaremos por parámetro los distintos componentes que usamos en la coroutine debido a que la hacemos static para poder usarla en el login para hacer el logout automáticamente. 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/720398686848548934/unknown.png)
