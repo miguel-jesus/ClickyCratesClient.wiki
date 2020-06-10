@@ -34,6 +34,10 @@ cuando añadamos uno se añadirá un canvas. Todos los fondos que vemos son imá
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/717061327876784218/interfazJuego.png)
 
+* También crearemos otra interfaz para un chat
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/720313109012545556/interfazJuegoChat.png)
+
 * Ejemplo de estructura:
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/717062695530135562/estructuraJuego.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720313895570505779/unknown.png)
