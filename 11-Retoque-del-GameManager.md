@@ -7,6 +7,9 @@
 * A continuación crearemos 4 funciones para incrementar el valor de nuestras variables int de cada objeto ,de esta forma tendremos un control de cuantos objetos y que objetos han sido destruidos
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/717131821636386816/unknown.png)
+* Ahora que contamos los objetos que destruye vamos a cambiar los valores en la interfaz a tiempo real ,es decir, que cada vez que destruya un objeto se actualizará al instante.
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/720408808152760482/unknown.png)
 
 * Ahora crearemos nuestras 2 Coroutines.
 1. ObjectsInfo : en esta Coroutine llamaremos a la Coroutne de la llamada Get de Objects de nuestro Helper y rellenaremos los campos de textos de cada objeto con su puntuación.
