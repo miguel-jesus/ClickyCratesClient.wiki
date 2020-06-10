@@ -4,7 +4,7 @@
 ***
 **PlayGame**
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/712843469713965127/PlayGame.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720401251556392970/unknown.png)
 ***
 
 **QuitGame**
