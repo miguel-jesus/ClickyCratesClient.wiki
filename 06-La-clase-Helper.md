@@ -2,7 +2,7 @@
 ***
 **InitializeToken**
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/712805622298443806/HelperIni.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720340879143075951/unknown.png)
 
 [Estructura de la obtención del token](https://github.com/miguel-jesus/ClickyCratesApi/wiki/2-Obtener-valores-de-la-api-con-token)
 ***
