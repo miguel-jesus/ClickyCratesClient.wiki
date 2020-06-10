@@ -6,7 +6,7 @@
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/716321606246334544/loginstart.png)
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/716594530454995004/loginCliente.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720394611704725525/loginCliente.png)
 ***
 
 **Logout**
