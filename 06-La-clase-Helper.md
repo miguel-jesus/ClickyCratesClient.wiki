@@ -16,7 +16,8 @@
 ***
 **UpdatePlayerInfo**
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/716241362533482566/UpdateInfoPlayer.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720379411903545394/unknown.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720379839441535056/unknown.png)
 
 Ahora ya podriamos volver a la clase [Player](https://github.com/miguel-jesus/ClickyCratesClient/wiki/4-La-clase-Player)
 ***
