@@ -12,3 +12,4 @@
 **Refresh y componentes**
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/720430548945862666/componentesMessage.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720431323470102528/unknown.png)
